@@ -1,6 +1,6 @@
 {
- "version": "1.3.2",
- "date": "2026-11-29",
- "title": "The install no longer stops where the first real install stopped: a folder name with a space, a site deploy that Vercel blocks, Railway settings that were never saved, and directions that no longer match the providers' pages.",
+ "version": "1.4.0",
+ "date": "2026-11-30",
+ "title": "Old ads come in as one ClickUp task per concept, filled from the ad names with you, and get a suggested outcome label.",
  "source": "evolve-ecommerce/lab-os"
 }
