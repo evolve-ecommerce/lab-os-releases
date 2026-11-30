@@ -1,6 +1,6 @@
 {
- "version": "1.4.0",
+ "version": "1.4.1",
  "date": "2026-11-30",
- "title": "Old ads come in as one ClickUp task per concept, filled from the ad names with you, and get a suggested outcome label.",
+ "title": "Overview and Team Stats no longer show \"Live data unavailable … postgrest 500\" when several people open them at the same moment.",
  "source": "evolve-ecommerce/lab-os"
 }
