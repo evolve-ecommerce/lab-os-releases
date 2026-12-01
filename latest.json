@@ -1,6 +1,6 @@
 {
- "version": "1.4.4",
+ "version": "1.4.5",
  "date": "2026-12-01",
- "title": "A media buyer's card on Team Stats counts the ads that buyer launched.",
+ "title": "The `new-ad-idea` skill now cleans your memo into WHAT / WHY / HOW and shows it to you before it makes the task.",
  "source": "evolve-ecommerce/lab-os"
 }
