@@ -1,6 +1,6 @@
 {
- "version": "1.4.8",
+ "version": "1.5.0",
  "date": "2026-12-01",
- "title": "The Launcher page is four sections with a menu on the left, so a media buyer no longer scrolls one long page.",
+ "title": "The Launcher works on one brand at a time, and its pages follow the order of a launch: a queue of approved tasks, a page to assemble the ads, the saved drafts, and the history of each push.",
  "source": "evolve-ecommerce/lab-os"
 }
