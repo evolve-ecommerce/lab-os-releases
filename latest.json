@@ -1,6 +1,6 @@
 {
- "version": "1.5.0",
- "date": "2026-12-01",
- "title": "The Launcher works on one brand at a time, and its pages follow the order of a launch: a queue of approved tasks, a page to assemble the ads, the saved drafts, and the history of each push.",
+ "version": "1.5.1",
+ "date": "2026-12-03",
+ "title": "Every skill of the kit now starts with `labos-`, so typing `/labos` in Claude Code shows them all together.",
  "source": "evolve-ecommerce/lab-os"
 }
